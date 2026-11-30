@@ -42,3 +42,4 @@ next-env.d.ts
 
 /cornell_movie_dialogs_corpus/
 /images_assignment
+.prettierrc
