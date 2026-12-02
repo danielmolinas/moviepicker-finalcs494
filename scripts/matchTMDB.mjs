@@ -9,7 +9,7 @@ if (!token || !databaseUrl) {
   throw new Error("Missing DATABASE_URL or TMDB_READ_ACCESS_TOKEN")
 }
 
-const overrides = JSON.parse(readFileSync("data/tmdb-overrides.json", "utf8"))
+const overrides = JSON.parse(readFileSync("data/tmdbOverrides.json", "utf8"))
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 
