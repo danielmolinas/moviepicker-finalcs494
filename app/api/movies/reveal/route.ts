@@ -1,4 +1,5 @@
 import { createServerDatabase } from "@/lib/supabaseServer"
+import { release } from "os"
 
 type TmdbVideo = {
   site: string,
@@ -9,6 +10,7 @@ type TmdbVideo = {
 
 type TmdbMovie = {
   title: string,
+  release_date?: string,
   poster_path: string | null,
   overview: string,
   genres: { name: string }[],
@@ -92,6 +94,7 @@ export async function POST(request: Request) {
 
       return Response.json({
         title: details.title,
+        releaseYear: details.release_date?.slice(0,4) || null,
         posterUrl: details.poster_path
           ? "https://image.tmdb.org/t/p/w500" + details.poster_path
           : null,
