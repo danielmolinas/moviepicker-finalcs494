@@ -1,9 +1,5 @@
-import { parseQuoteSearch } from "@/lib/quoteSearch"
+import { parseQuoteSearch, type QuoteSearchResult } from "@/lib/quoteSearch"
 import { createServerDatabase } from "@/lib/supabaseServer"
-
-type SearchResult =
-  | { status: "no_matches" | "exhausted" }
-  | { status: "match", quote: string, quoteId: string, movieId: string }
 
 export async function POST(request: Request) {
   const body = await request.json().catch(() => null)
@@ -41,7 +37,7 @@ export async function POST(request: Request) {
     return Response.json({ error: "Could not search quotes." }, { status: 500 })
   }
 
-  const result = data as SearchResult
+  const result = data as QuoteSearchResult
 
   if (result.status !== "match") {
     return Response.json({ status: result.status })
