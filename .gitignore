@@ -49,5 +49,4 @@ next-env.d.ts
 /scripts/applyTMDBmatches.mjs
 /scripts/benchmarkPipeline.mjs
 /scripts/pipelineChecks.mjs
-/scripts/tmdbCatalog.mjs
 /scripts/validatePipeline.mjs

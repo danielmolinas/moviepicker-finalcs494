@@ -1,5 +1,6 @@
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs"
+import { writeFileSync, mkdirSync } from "node:fs"
 import { Client } from "pg"
+import { exclusions, mappingNotes, overrides } from "./tmdbCatalog.mjs"
 
 const token = process.env.TMDB_READ_ACCESS_TOKEN
 const databaseUrl = process.env.DATABASE_URL
@@ -8,8 +9,6 @@ const sampleMode = process.argv.includes("--sample")
 if (!token || !databaseUrl) {
   throw new Error("Missing DATABASE_URL or TMDB_READ_ACCESS_TOKEN")
 }
-
-const overrides = JSON.parse(readFileSync("data/tmdbOverrides.json", "utf8"))
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 
@@ -83,14 +82,14 @@ const client = new Client({
 await client.connect()
 
 try {
-  const sampleIds = ["m0", "m33", "m307", "m390", "m555"]
+  const sampleIds = ["m0", "m33", "m160", "m307", "m430", "m593"]
 
   const query = sampleMode
-    ? `select id, title, raw_year, release_year
+    ? `select id, title, raw_year, release_year, tmdb_id
        from public.movies
        where id = any($1::text[])
        order by id`
-    : `select id, title, raw_year, release_year
+    : `select id, title, raw_year, release_year, tmdb_id
        from public.movies
        order by id`
 
@@ -109,10 +108,18 @@ try {
     let status
     let candidates = []
     let error = null
+    let note = null
 
-    if (Object.hasOwn(overrides, movie.id)) {
+    if (Object.hasOwn(exclusions, movie.id)) {
+      status = "excluded"
+      note = exclusions[movie.id].reason
+    } else if (Object.hasOwn(overrides, movie.id)) {
       status = "confirmed override"
       candidates = [{ id: overrides[movie.id] }]
+      note = mappingNotes[movie.id]?.reason ?? null
+    } else if (movie.tmdb_id !== null) {
+      status = "existing link"
+      candidates = [{ id: movie.tmdb_id }]
     } else {
       try {
         const results = await searchTMDB(movie.title, movie.release_year)
@@ -154,6 +161,7 @@ try {
         status = "request failed"
         error = err.message
       }
+      await sleep(300)
     }
 
     report.push({
@@ -161,14 +169,14 @@ try {
       cornell_title: movie.title,
       raw_year: movie.raw_year,
       release_year: movie.release_year,
+      current_tmdb_id: movie.tmdb_id,
       status,
       candidates,
+      note,
       error,
     })
 
     console.log(`[${index + 1}/${movies.length}] ${movie.title}: ${status}`)
-
-    await sleep(300)
   }
 
   mkdirSync("reports", { recursive: true })
