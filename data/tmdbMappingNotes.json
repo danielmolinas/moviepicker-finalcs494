@@ -1,0 +1,260 @@
+{
+  "m10": {
+    "cornellTitle": "affliction",
+    "cornellYear": 1997,
+    "tmdbTitle": "Affliction",
+    "tmdbYear": 1998,
+    "reason": "Paul Schrader's adaptation matches Jill, Rolfe and the LaRiviere family. Cornell's 1997 year is consistent with the festival run. TMDB dates the release to 1998.",
+    "sources": [
+      "https://catalog.afi.com/Film/60625-AFFLICTION"
+    ]
+  },
+  "m42": {
+    "cornellTitle": "casablanca",
+    "cornellYear": 1942,
+    "tmdbTitle": "Casablanca",
+    "tmdbYear": 1943,
+    "reason": "Rick, Ilsa, Laszlo and Renault match Michael Curtiz's film. AFI documents the 1942 premiere and 1943 release dates.",
+    "sources": [
+      "https://catalog.afi.com/Catalog/MovieDetails/27175?cxt=topsearches"
+    ]
+  },
+  "m56": {
+    "cornellTitle": "even cowgirls get the blues",
+    "cornellYear": 1993,
+    "tmdbTitle": "Even Cowgirls Get the Blues",
+    "tmdbYear": 1994,
+    "reason": "Sissy, the Chink, the Countess and the 1993 festival history identify Gus Van Sant's film. TMDB dates the release to 1994.",
+    "sources": [
+      "https://www.latimes.com/archives/la-xpm-1993-10-14-ca-45777-story.html"
+    ]
+  },
+  "m75": {
+    "cornellTitle": "ghostbusters",
+    "cornellYear": 1986,
+    "tmdbTitle": "Ghostbusters",
+    "tmdbYear": 1984,
+    "reason": "Venkman, Stantz, Spengler, Dana and Gozer-era characters identify Ivan Reitman's original 1984 film. The corpus lists 1986."
+  },
+  "m114": {
+    "cornellTitle": "léon",
+    "cornellYear": 1994,
+    "tmdbTitle": "Léon: The Professional",
+    "tmdbYear": 1994,
+    "reason": "Léon, Mathilda and Stansfield identify Luc Besson's film. The English title adds The Professional."
+  },
+  "m131": {
+    "cornellTitle": "mash",
+    "cornellYear": 1970,
+    "tmdbTitle": "M*A*S*H",
+    "tmdbYear": 1970,
+    "reason": "Hawkeye, Trapper, Hot Lips and Duke match Robert Altman's theatrical film. TMDB punctuates the title M*A*S*H."
+  },
+  "m135": {
+    "cornellTitle": "mighty morphin power rangers",
+    "cornellYear": 1994,
+    "tmdbTitle": "Mighty Morphin Power Rangers: The Movie",
+    "tmdbYear": 1995,
+    "reason": "Ivan Ooze and Dulcea distinguish the 1995 theatrical film from the television series."
+  },
+  "m159": {
+    "cornellTitle": "pirates of the caribbean",
+    "cornellYear": 2003,
+    "tmdbTitle": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "tmdbYear": 2003,
+    "reason": "Barbossa, Anamaria and Norrington identify The Curse of the Black Pearl. The corpus uses the franchise title."
+  },
+  "m181": {
+    "cornellTitle": "simone",
+    "cornellYear": 2010,
+    "tmdbTitle": "S1m0ne",
+    "tmdbYear": 2002,
+    "reason": "Andrew Niccol's source draft and credited characters Viktor, Simone and Elaine match S1m0ne (2002)."
+  },
+  "m193": {
+    "cornellTitle": "star trek: the wrath of khan",
+    "cornellYear": 1982,
+    "tmdbTitle": "Star Trek II: The Wrath of Khan",
+    "tmdbYear": 1982,
+    "reason": "Khan, Saavik, Carol and David Marcus match Star Trek II. The corpus omits the sequel number."
+  },
+  "m227": {
+    "cornellTitle": "new nightmare",
+    "cornellYear": 1994,
+    "tmdbTitle": "Wes Craven's New Nightmare",
+    "tmdbYear": 1994,
+    "reason": "Heather, Dylan, Wes Craven and Robert Englund match the metafictional sequel. TMDB includes Wes Craven's name in the title."
+  },
+  "m265": {
+    "cornellTitle": "beetle juice",
+    "cornellYear": 1988,
+    "tmdbTitle": "Beetlejuice",
+    "tmdbYear": 1988,
+    "reason": "Lydia, Adam, Barbara and Betelgeuse match Tim Burton's 1988 Beetlejuice."
+  },
+  "m274": {
+    "cornellTitle": "blood simple.",
+    "cornellYear": 1984,
+    "tmdbTitle": "Blood Simple",
+    "tmdbYear": 1985,
+    "reason": "Abby, Marty, Ray and Meurice match the Coen film. The corpus uses 1984 while TMDB dates the release to 1985."
+  },
+  "m277": {
+    "cornellTitle": "la battaglia di algeri",
+    "cornellYear": 1966,
+    "tmdbTitle": "The Battle of Algiers",
+    "tmdbYear": 1966,
+    "reason": "Ali, Ben M'Hidi and Mathieu match The Battle of Algiers. The corpus uses the Italian title."
+  },
+  "m297": {
+    "cornellTitle": "nuovo cinema paradiso",
+    "cornellYear": 1988,
+    "tmdbTitle": "Cinema Paradiso",
+    "tmdbYear": 1988,
+    "reason": "Alfredo, Salvatore, Elena and Spaccafico match Giuseppe Tornatore's Cinema Paradiso, the English title."
+  },
+  "m307": {
+    "cornellTitle": "crash",
+    "cornellYear": 2004,
+    "tmdbTitle": "Crash",
+    "tmdbYear": 1996,
+    "reason": "Cornell's original URL names the 1996 film. Its James, Catherine, Helen and Vaughan match the Cannes festival synopsis and TMDB credits for David Cronenberg's film. Keep the reviewed override despite the corpus's 2004 label.",
+    "sources": [
+      "https://www.festival-cannes.com/en/f/crash/",
+      "https://www.themoviedb.org/movie/884/cast"
+    ]
+  },
+  "m310": {
+    "cornellTitle": "crouching tiger, hidden dragon",
+    "cornellYear": 2003,
+    "tmdbTitle": "Crouching Tiger, Hidden Dragon",
+    "tmdbYear": 2000,
+    "reason": "Jen Yu, Li Mu Bai, Lo and Jade Fox identify Ang Lee's 2000 film. The corpus says 2003."
+  },
+  "m322": {
+    "cornellTitle": "the devil and daniel webster",
+    "cornellYear": 2004,
+    "tmdbTitle": "All That Money Can Buy",
+    "tmdbYear": 1941,
+    "reason": "Belle, Jabez Stone, Miser Stevens and Scratch identify Dieterle's 1941 adaptation, originally released as All That Money Can Buy. Baldwin's later adaptation takes place in a publishing setting.",
+    "sources": [
+      "https://catalog.afi.com/Film/26590-ALL-THAT-MONEY-CAN-BUY"
+    ]
+  },
+  "m337": {
+    "cornellTitle": "star wars: the empire strikes back",
+    "cornellYear": 1982,
+    "tmdbTitle": "The Empire Strikes Back",
+    "tmdbYear": 1980,
+    "reason": "Piett, Lando and the source script's Episode V identity point to the 1980 film. The corpus says 1982."
+  },
+  "m363": {
+    "cornellTitle": "game 6",
+    "cornellYear": 2005,
+    "tmdbTitle": "Game 6",
+    "tmdbYear": 2006,
+    "reason": "Nicky Rogan, Steven Schwimmer and the surrounding cast identify the film written by Don DeLillo. The corpus year is 2005 and TMDB lists 2006."
+  },
+  "m399": {
+    "cornellTitle": "interview with the vampire: the vampire chronicles",
+    "cornellYear": 1994,
+    "tmdbTitle": "Interview with the Vampire",
+    "tmdbYear": 1994,
+    "reason": "Louis, Lestat, Claudia and interviewer Malloy identify Neil Jordan's 1994 film. TMDB omits The Vampire Chronicles."
+  },
+  "m430": {
+    "cornellTitle": "manhunt",
+    "cornellYear": 2003,
+    "tmdbTitle": "Bloodfist 7: Manhunt",
+    "tmdbYear": 1995,
+    "reason": "The draft credits Brendan Broderick and Rob Kerchner. Jonathan Winfrey's 1995 Bloodfist entry credits both and matches Jim Trudell, Captain Doyle, Craig, Marvosa, Zydowski and Tubbs. The original video release also used Manhunt.",
+    "sources": [
+      "https://thescriptsavant.com/movies/Man_Hunt.pdf",
+      "https://www.imdb.com/title/tt0112533/"
+    ]
+  },
+  "m448": {
+    "cornellTitle": "mulholland dr.",
+    "cornellYear": 2001,
+    "tmdbTitle": "Mulholland Drive",
+    "tmdbYear": 2001,
+    "reason": "David Lynch's source draft shares Betty, Adam, Coco and the Cowboy with the 2001 feature. TMDB spells out Drive. Treat this as draft material for the same production."
+  },
+  "m489": {
+    "cornellTitle": "star wars: episode vi - return of the jedi",
+    "cornellYear": 1983,
+    "tmdbTitle": "Return of the Jedi",
+    "tmdbYear": 1983,
+    "reason": "The source draft is titled Revenge of the Jedi, with Ackbar, Jerjerrod, Boushh and Vader from the 1983 film. TMDB uses Return of the Jedi."
+  },
+  "m510": {
+    "cornellTitle": "seven days to live",
+    "cornellYear": 2000,
+    "tmdbTitle": "7 Days to Live",
+    "tmdbYear": 2000,
+    "reason": "Ellen, Martin and Paul identify Sebastian Niemann's horror film. TMDB uses the digit 7."
+  },
+  "m527": {
+    "cornellTitle": "spare me",
+    "cornellYear": 1992,
+    "tmdbTitle": "Spare Me",
+    "tmdbYear": 1993,
+    "reason": "The source screenplay follows bowler Theo Skinner, matching Matthew Harrison's completed feature. TMDB external-ID lookup identifies tt0108200 as the 1993 entry.",
+    "sources": [
+      "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/Spare-Me.pdf",
+      "https://www.imdb.com/title/tt0108200/"
+    ]
+  },
+  "m535": {
+    "cornellTitle": "stranglehold",
+    "cornellYear": 2007,
+    "tmdbTitle": "Stranglehold",
+    "tmdbYear": 1994,
+    "reason": "The source draft by Mark Evan Schwartz, Rob Kerchner and Brendan Broderick depicts Cooper, Richter, Filmore and White, who match the 1994 Cirio H. Santiago film. The 2007 search hit is a separate title.",
+    "sources": [
+      "https://www.horrorlair.com/scripts/strangehold.txt"
+    ]
+  },
+  "m537": {
+    "cornellTitle": "suburbia",
+    "cornellYear": 1996,
+    "tmdbTitle": "SubUrbia",
+    "tmdbYear": 1997,
+    "reason": "Buff, Bee-Bee, Pony, Sooze and Tim identify Richard Linklater's SubUrbia. Penelope Spheeris's 1984 film has different characters."
+  },
+  "m539": {
+    "cornellTitle": "sunset blvd.",
+    "cornellYear": 1950,
+    "tmdbTitle": "Sunset Boulevard",
+    "tmdbYear": 1950,
+    "reason": "Norma, Joe Gillis, Max and Betty identify Billy Wilder's film. The corpus abbreviates Boulevard."
+  },
+  "m548": {
+    "cornellTitle": "taking sides",
+    "cornellYear": 2001,
+    "tmdbTitle": "Taking Sides",
+    "tmdbYear": 2002,
+    "reason": "Furtwängler, Steve Arnold, Emmi and Rode identify István Szabó's film. TMDB dates the release to 2002 rather than Cornell's 2001."
+  },
+  "m561": {
+    "cornellTitle": "le grand bleu",
+    "cornellYear": 1988,
+    "tmdbTitle": "The Big Blue",
+    "tmdbYear": 1988,
+    "reason": "Enzo, Jacques and Johana identify Luc Besson's Le Grand Bleu. The other same-year English-title match credits Monroe, Jack and Carmen."
+  },
+  "m596": {
+    "cornellTitle": "viridiana",
+    "cornellYear": 1961,
+    "tmdbTitle": "Viridiana",
+    "tmdbYear": 1962,
+    "reason": "Viridiana, Don Jaime, Jorge and Ramona identify Luis Buñuel's film. The corpus and TMDB list different release years."
+  },
+  "m605": {
+    "cornellTitle": "who's your daddy?",
+    "cornellYear": 2003,
+    "tmdbTitle": "Who's Your Daddy?",
+    "tmdbYear": 2004,
+    "reason": "The source URL credits Maria Veltre and Jack Sekowski, both credited on the Andy Fickman film. Corpus lines L652435 and L652167 match the premise of a young heir to an adult-magazine empire, despite renamed leads and the 2004 TMDB date."
+  }
+}

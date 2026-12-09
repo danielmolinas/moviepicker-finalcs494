@@ -1,0 +1,24 @@
+{
+  "m160": {
+    "previousTmdbId": 437782,
+    "reason": "The Cornell source is the March 17, 1995 Wachowski draft. Quote IDs L444536 and L444537 match consecutive Argon and Sim exchanges in that draft, and the same corpus names include O'Brien, Susan and Nebbleman. The Writers Guild Foundation catalogs the screenplay as unproduced. TMDB 437782 is Sarah Pia Anderson's 1999 medical drama, written by Robin Mukherjee, with Joe and Erin McConnell. No defensible replacement for this exact screenplay surfaced."
+  },
+  "m237": {
+    "reason": "The source is Peter Briggs's unused Aliens vs. Predator draft, with Hiroko, Revna and Ackland. TMDB 395 has Alexa Woods and Charles Bishop Weyland and is the separately produced 2004 Paul W. S. Anderson film."
+  },
+  "m449": {
+    "reason": "The script archive identifies the same Awesome Film draft as unproduced. The surviving screenplay copy has Matthew, Saundra, Zach and a lethal theme park. The 2009 TV title centers on Douglas Hain and Carrie Walsh, and the movie search only found the unrelated Alice in Murderland."
+  },
+  "m457": {
+    "reason": "The Cornell link points to William Gibson's 1990 screenplay. The source archive lists it as unproduced. TMDB movie search returned no exact film. The Apple TV series is a separate adaptation of the 1984 novel, even though it shares Case and Molly."
+  },
+  "m475": {
+    "reason": "The source is Raymond Chandler's unproduced 1949 screenplay, with Betty, Brandon, Margo and Killaine. Neither 1996 candidate matches its characters or screenwriter."
+  },
+  "m593": {
+    "reason": "This is another transcript of Sidney Lumet's 1982 The Verdict, already linked via m225 to TMDB 24226. Shared characters include Galvin, Concannon and Dr. Towler. The corpus has 630 shared normalized dialogue texts out of 647 distinct normalized texts in m593 and 650 in m225. Leave m593 unlinked pending a separate deduplication decision, so the current movie-ID-based browsing does not repeat the film."
+  },
+  "m603": {
+    "reason": "The Cornell source is the historical online Witching Hour screenplay attributed to Anne Rice, with Rowan and Lasher. An unproduced Anne Rice screenplay is documented, though the archive notes uncertainty about the exact online draft's authorship. The Mayfair Witches series is a later, separate adaptation."
+  }
+}
