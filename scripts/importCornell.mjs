@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
 
 const corpus = resolve(
-  "cornell_movie_dialogs_corpus",
+  "data", "cornell",
   "cornell movie-dialogs corpus",
 )
 const separator = " +++$+++ "
