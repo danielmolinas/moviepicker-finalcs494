@@ -38,6 +38,7 @@ export default function MoviePicker() {
   const [activeQuery, setActiveQuery] = useState("")
   const [result, setResult] = useState<QuoteMatch | null>(null)
   const [movie, setMovie] = useState<MovieDetails | null>(null)
+  const [failedBackdropUrl, setFailedBackdropUrl] = useState<string | null>(null)
   const [seenMovieIds, setSeenMovieIds] = useState<string[]>([])
   const [notice, setNotice] = useState<"no_matches" | "exhausted" | null>(null)
   const [pending, setPending] = useState<"search" | "next" | "reveal" | null>(
@@ -137,12 +138,10 @@ export default function MoviePicker() {
 
     setPending("reveal")
     setError("")
+    setFailedBackdropUrl(null)
 
     try {
-      const [details] = await Promise.all([
-        postJson<MovieDetails>("/api/movies/reveal", { quoteId: result.quoteId }),
-        new Promise<void>((resolve) => setTimeout(resolve, 750)),
-      ])
+      const details = await postJson<MovieDetails>("/api/movies/reveal", { quoteId: result.quoteId })
       setMovie(details)
     } catch {
       setError("Could not reveal the movie. Try again.")
@@ -293,7 +292,7 @@ export default function MoviePicker() {
                   py: 3,
                 }}
           >
-            {movie?.backdropUrl && (
+            {movie?.backdropUrl && movie.backdropUrl !== failedBackdropUrl && (
               <Box
                 aria-hidden="true"
                 sx={{
@@ -308,7 +307,13 @@ export default function MoviePicker() {
                   maskRepeat: "no-repeat",
                 }}
               >
-                <Image src={movie.backdropUrl} alt="" fill sizes="(max-width: 1380px) 100vw, 1380px" loading="eager"
+                <Image
+                  src={movie.backdropUrl}
+                  alt=""
+                  fill
+                  sizes="(max-width: 1280px) 100vw, 1280px"
+                  loading="eager"
+                  onError={() => setFailedBackdropUrl(movie.backdropUrl)}
                   style={{
                     objectFit: "cover",
                     objectPosition: "center 35%",

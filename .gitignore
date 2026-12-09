@@ -44,3 +44,10 @@ next-env.d.ts
 /images_assignment
 .prettierrc
 /reports
+
+# Local pipeline scripts
+/scripts/applyTMDBmatches.mjs
+/scripts/benchmarkPipeline.mjs
+/scripts/pipelineChecks.mjs
+/scripts/tmdbCatalog.mjs
+/scripts/validatePipeline.mjs

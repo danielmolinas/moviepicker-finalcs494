@@ -53,6 +53,7 @@ export default function MovieCard({
   onNext,
 }: MovieCardProps) {
   const [trailerOpen, setTrailerOpen] = useState(false)
+  const [failedPosterUrl, setFailedPosterUrl] = useState<string | null>(null)
   const yearAndRuntime = [movie.releaseYear, formatRuntime(movie.runtime)]
     .filter(Boolean)
     .join(" · ")
@@ -77,13 +78,23 @@ export default function MovieCard({
       >
         {movie.posterUrl && (
           <Box sx={{ minWidth: 0, gridRow: { sm: "span 2" }, position: "relative", aspectRatio: "235 / 353" }}>
-            <Image
-              src={movie.posterUrl}
-              alt={movie.title + " poster"}
-              fill
-              sizes="(max-width: 599px) 29vw, (max-width: 1020px) 23vw, 235px"
-              style={{ objectFit: "contain", borderRadius: 6, boxShadow: "0 10px 30px rgba(0, 0, 0, 0.28)" }}
-            />
+            {movie.posterUrl === failedPosterUrl ? (
+              <Box
+                role="img"
+                aria-label={movie.title + " poster unavailable"}
+                sx={{ position: "absolute", inset: 0, bgcolor: "background.paper", border: 1, borderColor: "divider", borderRadius: "6px" }}
+              />
+            ) : (
+              <Image
+                src={movie.posterUrl}
+                alt={movie.title + " poster"}
+                fill
+                sizes="(max-width: 599px) 29vw, (max-width: 1020px) 23vw, 235px"
+                loading="eager"
+                onError={() => setFailedPosterUrl(movie.posterUrl)}
+                style={{ objectFit: "contain", borderRadius: 6, boxShadow: "0 10px 30px rgba(0, 0, 0, 0.28)" }}
+              />
+            )}
           </Box>
         )}
 
