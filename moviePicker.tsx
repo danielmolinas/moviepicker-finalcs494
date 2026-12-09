@@ -14,6 +14,7 @@ import { editorialLabelSx, paperCardSx, screenplayColors, screenplayFont } from 
 import { MAX_QUOTE_SEARCH_LENGTH, type QuoteMatch, type QuoteSearchResult } from "@/lib/quoteSearch"
 
 const pageContainerSx = { maxWidth: 1120, px: { xs: 2.5, sm: 4 } }
+const compactHomepage = "@media (min-width: 600px) and (max-height: 1150px)"
 
 const noticeSx = {
   ...paperCardSx,
@@ -179,6 +180,7 @@ export default function MoviePicker() {
           flex: "1 0 auto",
           ...pageContainerSx,
           pt: { xs: 3, sm: 4 },
+          [compactHomepage]: showIntro ? { pt: 3 } : undefined,
           display: "flex",
           flexDirection: "column",
         }}
@@ -224,9 +226,26 @@ export default function MoviePicker() {
         </Box>
 
         {showIntro ? (
-          <Stack sx={{ flex: "1 0 auto", justifyContent: "space-between", gap: { xs: 3, sm: 4 }, pb: { xs: 3.5, sm: 4 } }}>
-            <Box sx={{ mt: { xs: 4, sm: 5 } }}>
-              <Box sx={{ position: "relative", textAlign: "center", pt: { sm: 2 }, pb: { xs: 1, sm: 2 }, mb: { xs: 2, sm: 3 } }}>
+          <Stack
+            sx={{
+              flex: "1 0 auto",
+              justifyContent: "space-between",
+              gap: { xs: 3, sm: 4 },
+              pb: { xs: 3.5, sm: 4 },
+              [compactHomepage]: { gap: 2, pb: 3 },
+            }}
+          >
+            <Box sx={{ mt: { xs: 4, sm: 5 }, [compactHomepage]: { mt: 2 } }}>
+              <Box
+                sx={{
+                  position: "relative",
+                  textAlign: "center",
+                  pt: { sm: 2 },
+                  pb: { xs: 1, sm: 2 },
+                  mb: { xs: 2, sm: 3 },
+                  [compactHomepage]: { pt: 0, pb: 1, mb: 2 },
+                }}
+              >
                 <Typography aria-hidden="true" sx={{ ...editorialLabelSx, position: "absolute", top: 0, left: 0, opacity: 0.45, display: { xs: "none", sm: "block" } }}>
                   INT.
                 </Typography>
@@ -243,7 +262,7 @@ export default function MoviePicker() {
                 >
                   Find a movie<br />through dialogue.
                 </Typography>
-                <Typography sx={{ color: "text.secondary", fontSize: "0.9375rem", mt: { xs: 2, sm: 2.5 }, maxWidth: 490, mx: "auto" }}>
+                <Typography sx={{ color: "text.secondary", fontSize: "0.9375rem", mt: { xs: 2, sm: 2.5 }, maxWidth: 490, mx: "auto", [compactHomepage]: { mt: 1.5 } }}>
                   Enter a word or phrase to browse matching quotes. If a line interests
                   you, reveal the movie.
                 </Typography>
